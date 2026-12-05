@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deezayas Creep Shoppe | The Occult Cabinet</title>
+<meta name="description" content="Spooky dolls, skulls, mystic figures, ghosts and occult curios from Deezayas Creep Shoppe.">
+<link rel="icon" href="images/logo-small.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="images/logo-small.png" alt="" width="56" height="56"><span>Deezayas <em>Creep Shoppe</em></span></a>
+  <nav aria-label="Main">
+    <a href="#shop">The Offerings</a><a href="#collections">The Circles</a><a href="events.html">Events</a><a href="readings.html">Readings</a><a href="poems.html">Poems</a><a href="#about">Our Lore</a><a href="#help">Help</a><a href="contact.html">Contact</a>
+  </nav>
+  <button class="btn ghost" id="cartOpen">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="altar"><svg class="sigil" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="188"/><circle cx="200" cy="200" r="166"/><circle cx="200" cy="200" r="150"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(0 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(10 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(20 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(30 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(40 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(50 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(60 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(70 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(80 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(90 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(100 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(110 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(120 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(130 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(140 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(150 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(160 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(170 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(180 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(190 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(200 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(210 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(220 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(230 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(240 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(250 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(260 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(270 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(280 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(290 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(300 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(310 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(320 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(330 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(340 200 200)"/><line x1="200" y1="14" x2="200" y2="22" transform="rotate(350 200 200)"/><path d="M200.0 350.0 L111.8 78.6 L342.7 246.4 L57.3 246.4 L288.2 78.6 Z"/></svg><img src="images/logo.webp" alt="Deezayas Creep Shoppe emblem: a raven perched on a skull beneath a crescent moon"></div>
+    <p class="kicker">The candles are already lit</p>
+    <h1>Enter the Occult Cabinet</h1>
+    <p>Altar tools, black candles, divination, bones and idols for those who keep strange hours.</p>
+    <p><a class="btn" href="#shop">Cross the threshold</a></p>
+  </section>
+
+  <section id="collections">
+    <h2>The Circles</h2>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section id="shop">
+    <h2>The Offerings</h2>
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="Filter by collection"></div>
+      <input type="search" id="search" placeholder="Search the cabinet" aria-label="Search products">
+      <select id="sort" aria-label="Sort products">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about" class="panel">
+    <h2>Our Lore</h2>
+    <p><mark>[Write your story here: who you are, how the Shoppe began, and where your pieces come from.]</mark></p>
+  </section>
+
+  <section id="help">
+    <h2>Terms of the Pact</h2>
+    <details><summary>Shipping</summary><p><mark>[Where you ship, cost and processing time]</mark></p></details>
+    <details><summary>Returns</summary><p><mark>[Return window and conditions]</mark></p></details>
+    <details><summary>Contact</summary><p><a href="contact.html">Send us a message</a>. <mark>[Your shop email and social links]</mark></p></details>
+    <details><summary>Privacy and terms</summary><p><mark>[Add your privacy policy and terms before launch]</mark></p></details>
+  </section>
+</main>
+
+<footer>
+  <img src="images/logo-small.png" alt="" width="72" height="72">
+  <p>&copy; 2026 Deezayas Creep Shoppe</p>
+</footer>
+
+<dialog id="product" aria-label="Product details"></dialog>
+<dialog id="cart" class="drawer" aria-label="Shopping cart">
+  <div class="row"><h2>Your Cart</h2><button class="btn ghost" data-close>Close</button></div>
+  <ul id="cartItems"></ul>
+  <p class="row total"><span>Subtotal</span><strong id="subtotal">$0.00</strong></p>
+  <button class="btn" disabled>Checkout coming soon</button>
+</dialog>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Deezayas Creep Shoppe</title>
+<meta name="description" content="Send a message to Deezayas Creep Shoppe.">
+<link rel="icon" href="images/logo-small.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="images/logo-small.png" alt="" width="56" height="56"><span>Deezayas <em>Creep Shoppe</em></span></a>
+  <nav aria-label="Main">
+    <a href="index.html#shop">The Offerings</a><a href="index.html#collections">The Circles</a><a href="events.html">Events</a><a href="readings.html">Readings</a><a href="poems.html">Poems</a><a href="index.html#about">Our Lore</a><a href="index.html#help">Help</a><a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <a class="btn ghost" href="index.html#shop">Back to the shop</a>
+</header>
+<main>
+  <section>
+    <h1 class="center">Summon Us</h1>
+    <p class="center">Questions about an item, an order or an event? Leave a message.</p>
+    <form id="contact" class="contact">
+      <label for="name">Your name</label>
+      <input id="name" name="name" autocomplete="name" required maxlength="100">
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option>Question about an item</option><option>Order help</option><option>Events</option><option>Book a reading</option><option>Something else</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="7" required maxlength="1500"></textarea>
+      <input class="trap" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <img src="images/logo-small.png" alt="" width="72" height="72">
+  <p>&copy; 2026 Deezayas Creep Shoppe</p>
+</footer>
+<script src="js/contact.js"></script>
+</body>
+</html>
